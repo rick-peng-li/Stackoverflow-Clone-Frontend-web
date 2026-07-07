@@ -1,4 +1,4 @@
-# Stack Overflow 克隆项目 - 前端
+# Stack Overflow - 前端
 
 [![Version](https://img.shields.io/static/v1?label=version&message=2.0.0&color=blue)](https://shields.io/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://shields.io/)
@@ -6,8 +6,6 @@
 ## 项目简介
 
 本项目是一个 Stack Overflow 的克隆版本，是一个面向程序员的问答社区网站。用户可以在这里提问、回答问题、评论、投票，并通过标签系统组织和发现内容。
-
-**后端代码仓库**: [Stackoverflow-Clone-Backend](https://github.com/Mayank0255/Stackoverflow-Clone-Backend)
 
 **线上演示**: [stackoverflow-clone-client.vercel.app](https://stackoverflow-clone-client.vercel.app)
 
